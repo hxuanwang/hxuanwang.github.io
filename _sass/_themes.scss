@@ -4,8 +4,7 @@
  * This file is intentionally self-contained: it uses NO Sass variables, so it
  * compiles regardless of how the installed gem structures its own modules.
  * Light mode uses the site's custom palette; dark mode replicates the gem's
- * compiled default values. Starter-specific component rules (blog cards,
- * navbar material, notes list, type discipline) are appended at the bottom.
+ * default palette. Site typography and layout follow the color tokens.
  ******************************************************************************/
 
 :root {
@@ -43,9 +42,12 @@
   --global-danger-block-title: #c00;
 
   #light-toggle-system {
-    padding-left: 10px;
-    padding-top: 12px;
     display: block;
+    width: 1rem;
+    height: 1rem;
+    border: 1.5px solid currentColor;
+    border-radius: 50%;
+    background: linear-gradient(90deg, currentColor 50%, transparent 50%);
   }
 
   #light-toggle-dark {
@@ -80,9 +82,9 @@ html[data-theme="dark"] {
   --global-bg-color: #1c1c1d;
   --global-code-bg-color: #2c3237;
   --global-text-color: #e8e8e8;
-  --global-text-color-light: #828282;
-  --global-theme-color: #2698ba;
-  --global-hover-color: #2698ba;
+  --global-text-color-light: #a9a8a8;
+  --global-theme-color: #7ac4d6;
+  --global-hover-color: #a3dbe5;
   --global-hover-text-color: #ffffff;
   --global-footer-bg-color: #e8e8e8;
   --global-footer-text-color: #1c1c1d;
@@ -123,8 +125,6 @@ html[data-theme-setting="dark"] {
   }
 
   #light-toggle-dark {
-    padding-left: 10px;
-    padding-top: 12px;
     display: block;
   }
 
@@ -148,71 +148,121 @@ html[data-theme-setting="light"] {
   }
 
   #light-toggle-light {
-    padding-left: 10px;
-    padding-top: 12px;
     display: block;
   }
 }
 
 /*******************************************************************************
- * Starter customizations
+ * Site layout
  ******************************************************************************/
 
-// Capitalize the gem-owned "news" heading on the Home page to "News".
-h2 a[href$="/news/"] {
-  text-transform: capitalize;
+:root {
+  --site-gutter: clamp(1.25rem, 4vw, 2.25rem);
+  --font-serif: "Crimson Pro", "Crimson Text", "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
-// Translucent fixed navbar (navbar_fixed: true) — reads as a material over
-// scrolling content rather than an opaque bar. Overrides the gem's solid
-// `.navbar` background via higher specificity (ID selector).
+body.sticky-bottom-footer {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+body.sticky-bottom-footer > [role="main"] {
+  flex-grow: 1;
+  width: 100%;
+}
+
+body.fixed-top-nav > [role="main"] {
+  margin-top: clamp(2.75rem, 5vw, 4rem);
+}
+
+#navbar > .container,
+body > [role="main"].container,
+body > footer.sticky-bottom > .container {
+  padding-inline: var(--site-gutter);
+}
+
 #navbar.navbar {
-  background-color: color-mix(in srgb, var(--global-bg-color) 72%, transparent);
+  padding-inline: 0;
+  background-color: color-mix(in srgb, var(--global-bg-color) 94%, transparent);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   opacity: 1;
 }
 
-// Blog post cards: full-width thumbnail, then date/meta, then title.
-// Instant, continuous pointer feedback (no artificial delay).
-.post-list > li.post-card {
-  transition: transform 150ms ease-out;
-
-  &:hover {
-    transform: translateY(-2px);
-  }
-
-  &:active {
-    transform: translateY(0) scale(0.99);
-    transition-duration: 60ms;
-  }
+#navbar .navbar-brand {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+  white-space: nowrap;
 }
 
-.post-card-img {
-  display: block;
-  width: 100%;
-  height: 420px;
-  object-fit: cover;
-  border-radius: 6px;
-  margin-bottom: 1rem;
-}
+#navbar #search-toggle {
+  .nav-link {
+    font-size: 0;
+    line-height: 1;
+  }
 
-@media (max-width: 576px) {
-  .post-card-img {
-    height: 220px;
+  .fa-magnifying-glass {
+    font-size: 1rem;
   }
 }
 
-// ----------------------------------------------------------------------------
-// jihaoliu.org-inspired design system
-// ----------------------------------------------------------------------------
-
-:root {
-  --font-serif: "Crimson Pro", "Crimson Text", "EB Garamond", Georgia, "Times New Roman", serif;
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+#navbar #light-toggle {
+  transform: none;
 }
 
-// Serif reading experience on an 18px base; meta text stays sans.
+@media (min-width: 576px) {
+  #navbar .navbar-brand {
+    font-size: clamp(1.25rem, 3.25vw, 1.4rem);
+  }
+
+  #navbar .navbar-menu-list {
+    align-items: center;
+    gap: 0.25rem;
+    font-size: clamp(0.9rem, 2.6vw, 1.125rem);
+  }
+
+  #navbar .navbar-nav .nav-link {
+    padding: 0.45rem clamp(0.4rem, 1.2vw, 0.6rem);
+  }
+}
+
+body > footer.sticky-bottom {
+  position: static;
+  margin-top: clamp(3rem, 7vw, 5.5rem);
+  border: 0;
+  padding-block: 0;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  line-height: 1.6;
+
+  .container {
+    padding-block: 0 1.8rem;
+    color: var(--global-text-color-light);
+    text-align: left;
+
+    &::before {
+      display: block;
+      margin-bottom: 1.25rem;
+      border-top: 1px solid var(--global-divider-color);
+      content: "";
+    }
+  }
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+    white-space: nowrap;
+
+    &:hover {
+      color: var(--global-hover-color);
+    }
+  }
+}
+
 body {
   font-family: var(--font-serif);
   font-size: 1.125rem;
@@ -232,7 +282,6 @@ p {
   font-family: var(--font-sans);
 }
 
-// Display type: tight tracking only at h1 size.
 h1 {
   font-size: 2rem;
   font-weight: 600;
@@ -240,8 +289,18 @@ h1 {
   letter-spacing: -0.01em;
 }
 
-// Small-caps sans subtitle under the site title (about page).
+.post-header h1.post-title,
+.blog-index h1,
+.blog-post h1 {
+  margin: 0;
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+}
+
 .post-header .desc {
+  margin-top: 0.9rem;
   font-family: var(--font-sans);
   font-size: 0.85rem;
   letter-spacing: 0.04em;
@@ -249,13 +308,177 @@ h1 {
   color: var(--global-text-color-light);
 }
 
-// Section headings with a quiet rule underneath.
 .post h2 {
   font-size: 1.4rem;
   font-weight: 600;
   margin-top: 2.5rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--global-divider-color);
+}
+
+.news-heading {
+  color: inherit;
+}
+
+.home-intro {
+  max-width: 62ch;
+  margin-top: 1.75rem;
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+  line-height: 1.45;
+}
+
+/*******************************************************************************
+ * Blog index and articles
+ ******************************************************************************/
+
+.blog-index-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: clamp(1.2rem, 3vw, 2rem);
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.blog-rss,
+.blog-meta,
+.blog-read-link,
+.blog-back-link {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.blog-rss,
+.blog-meta {
+  color: var(--global-text-color-light);
+  letter-spacing: 0.095em;
+  text-transform: uppercase;
+}
+
+.blog-entry {
+  padding-block: clamp(1.5rem, 3vw, 2.35rem);
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.blog-entry-link {
+  display: block;
+  color: var(--global-text-color);
+
+  &:hover,
+  &:focus-visible {
+    color: var(--global-text-color);
+    text-decoration: none;
+
+    .blog-read-link {
+      text-decoration: underline;
+      text-underline-offset: 0.25em;
+    }
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 0.5rem;
+  }
+}
+
+.blog-entry-with-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.blog-entry-copy {
+  h2 {
+    margin: 0.5rem 0 0.75rem;
+    font-size: clamp(2.1rem, 4.1vw, 3.45rem);
+    font-weight: 600;
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  p {
+    max-width: 38ch;
+    margin: 0 0 1.35rem;
+    color: var(--global-text-color-light);
+    font-size: clamp(1.13rem, 1.8vw, 1.3rem);
+    line-height: 1.4;
+  }
+}
+
+.blog-read-link,
+.blog-back-link {
+  color: var(--global-theme-color);
+
+  span {
+    display: inline-block;
+    margin-inline: 0.25em;
+  }
+}
+
+.blog-entry-cover,
+.blog-post-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.5rem;
+}
+
+.blog-post-header {
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.blog-back-link {
+  display: inline-block;
+  margin-bottom: 1.35rem;
+}
+
+.blog-post-subtitle {
+  margin: 0.65rem 0 0.85rem;
+  color: var(--global-text-color-light);
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  line-height: 1.25;
+}
+
+.blog-post-header .blog-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55em;
+  margin: 0.85rem 0 0;
+  line-height: 1.5;
+}
+
+.blog-prose {
+  max-width: 65ch;
+  margin: clamp(1.7rem, 5vw, 3.2rem) auto 0;
+  font-size: clamp(1.22rem, 2vw, 1.36rem);
+
+  p {
+    margin-bottom: 1.15em;
+    line-height: 1.55;
+  }
+
+  p:first-child {
+    font-size: 1.12em;
+    line-height: 1.45;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  a {
+    text-underline-offset: 0.15em;
+  }
+}
+
+@media (max-width: 680px) {
+  .blog-entry-with-cover {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 // Content links: no underline, a faint red baseline that solidifies on hover.
@@ -431,36 +654,33 @@ article li a:not(.btn),
 
 .contact-block {
   background: var(--global-card-bg-color);
-  padding: 1.5rem;
-  border-left: 3px solid var(--global-theme-color);
-  margin-top: 2.5rem;
-  font-size: 0.95rem;
+  padding: 1.1rem clamp(1rem, 3vw, 1.5rem);
+  border-left: 2px solid var(--global-theme-color);
+  margin: 1.75rem 0 0;
+  font-size: 0.88rem;
 }
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 5em 1fr;
-  row-gap: 0.4rem;
-  column-gap: 0.5em;
+  grid-template-columns: minmax(4.2rem, 6rem) minmax(0, 1fr);
+  gap: 0.45rem 0.75rem;
   align-items: baseline;
+
+  dt {
+    font-weight: 600;
+    color: var(--global-text-color-light);
+  }
+
+  dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
 }
 
-.contact-label {
-  font-weight: 500;
-  color: var(--global-text-color-light);
-}
-
-// Accessibility fallbacks: one consolidated block covering every
-// transition/animation introduced above.
 @media (prefers-reduced-motion: reduce) {
   * {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
-  }
-
-  .post-list > li.post-card:hover,
-  .post-list > li.post-card:active {
-    transform: none;
   }
 }
 

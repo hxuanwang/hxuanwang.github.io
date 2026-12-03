@@ -100,14 +100,15 @@ test("navbar menu stays right-aligned on desktop pages", async ({ page }, testIn
     }
     const containerBox = container.getBoundingClientRect();
     const menuBox = menu.getBoundingClientRect();
+    const containerPadding = Number.parseFloat(getComputedStyle(container).paddingRight);
     return {
-      containerRight: containerBox.right,
+      contentRight: containerBox.right - containerPadding,
       menuRight: menuBox.right,
     };
   });
 
   expect(alignment).not.toBeNull();
-  expect(Math.abs(alignment.menuRight - alignment.containerRight)).toBeLessThanOrEqual(24);
+  expect(Math.abs(alignment.menuRight - alignment.contentRight)).toBeLessThanOrEqual(1);
 });
 
 test("navbar search button opens modal and toggle buttons use pointer cursor", async ({ page }, testInfo) => {
@@ -204,6 +205,7 @@ test("project cards hover with upward lift animation", async ({ page }, testInfo
 
 test("teaching calendar toggle has pointer cursor and toggles calendar visibility", async ({ page }) => {
   await preparePage(page, "light");
+  await page.route("https://calendar.google.com/calendar/embed**", (route) => route.fulfill({ contentType: "text/html", body: "" }));
   await page.goto("/al-folio/teaching/", { waitUntil: "networkidle" });
   await stabilizeVisuals(page);
 

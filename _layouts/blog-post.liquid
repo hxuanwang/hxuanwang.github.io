@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<article class="blog-post" aria-labelledby="blog-post-title">
+  <header class="blog-post-header">
+    <a class="blog-back-link" href="{{ '/blog/' | relative_url }}"><span aria-hidden="true">←</span> Blog</a>
+    <h1 id="blog-post-title">{{ page.title | escape }}</h1>
+    {% if page.subtitle %}
+      <p class="blog-post-subtitle">{{ page.subtitle | escape }}</p>
+    {% endif %}
+    <p class="blog-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time>
+      {% if page.author %}
+        <span aria-hidden="true">·</span> {{ page.author | escape }}
+      {% endif %}
+    </p>
+  </header>
+  {% if page.thumbnail %}
+    <img
+      class="blog-post-cover"
+      src="{{ page.thumbnail | relative_url }}"
+      {% if page.thumbnail_width and page.thumbnail_height %}
+        width="{{ page.thumbnail_width }}"
+        height="{{ page.thumbnail_height }}"
+      {% endif %}
+      alt="{{ page.thumbnail_alt | escape }}"
+      fetchpriority="high"
+    >
+  {% endif %}
+  <div class="blog-prose" id="markdown-content">{{ content }}</div>
+</article>
