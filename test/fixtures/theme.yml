@@ -1,0 +1,9 @@
+disqus_shortname: al-folio
+
+collections:
+  projects:
+    output: true
+
+scholar:
+  last_name: [Einstein]
+  first_name: [Albert, A.]

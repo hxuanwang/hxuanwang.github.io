@@ -9,6 +9,7 @@ nav_order: 4
 
 {% assign institutions = site.teachings | group_by: "institution" %}
 {% for group in institutions %}
+
   <h3 class="group-heading">{{ group.name }}</h3>
   <ul class="teaching-list">
     {% assign courses = group.items | sort: "year" | reverse %}
@@ -21,4 +22,6 @@ nav_order: 4
       </li>
     {% endfor %}
   </ul>
+{% else %}
+No courses are listed yet.
 {% endfor %}

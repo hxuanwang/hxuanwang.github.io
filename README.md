@@ -323,7 +323,6 @@ For customization details please refer to [docs/CUSTOMIZE.md](docs/CUSTOMIZE.md)
 
 - Ownership boundaries: [docs/BOUNDARIES.md](docs/BOUNDARIES.md)
 - Plugin catalog metadata: [`_data/featured_plugins.yml`](_data/featured_plugins.yml)
-- Plugin catalog page source: [`_pages/plugins.md`](_pages/plugins.md)
 
 Naming convention:
 
@@ -385,7 +384,7 @@ Comprehensive guides for all aspects of your al-folio website:
 - **[FAQ](docs/FAQ.md)** – Frequently asked questions and solutions
 - **[Analytics](docs/ANALYTICS.md)** – Add website analytics and visitor tracking
 - **[SEO Guide](docs/SEO.md)** – Optimize for search engines and improve discoverability
-- **[Plugin Catalog](_pages/plugins.md)** – Featured and bundled plugin metadata
+- **[Plugin Catalog](_data/featured_plugins.yml)** – Featured and bundled plugin metadata
 
 ## Features
 

@@ -100,14 +100,15 @@ test("navbar menu stays right-aligned on desktop pages", async ({ page }, testIn
     }
     const containerBox = container.getBoundingClientRect();
     const menuBox = menu.getBoundingClientRect();
+    const containerPadding = Number.parseFloat(getComputedStyle(container).paddingRight);
     return {
-      containerRight: containerBox.right,
+      contentRight: containerBox.right - containerPadding,
       menuRight: menuBox.right,
     };
   });
 
   expect(alignment).not.toBeNull();
-  expect(Math.abs(alignment.menuRight - alignment.containerRight)).toBeLessThanOrEqual(24);
+  expect(Math.abs(alignment.menuRight - alignment.contentRight)).toBeLessThanOrEqual(1);
 });
 
 test("navbar search button opens modal and toggle buttons use pointer cursor", async ({ page }, testInfo) => {
@@ -204,6 +205,7 @@ test("project cards hover with upward lift animation", async ({ page }, testInfo
 
 test("teaching calendar toggle has pointer cursor and toggles calendar visibility", async ({ page }) => {
   await preparePage(page, "light");
+  await page.route("https://calendar.google.com/calendar/embed**", (route) => route.fulfill({ contentType: "text/html", body: "" }));
   await page.goto("/al-folio/teaching/", { waitUntil: "networkidle" });
   await stabilizeVisuals(page);
 
@@ -248,20 +250,20 @@ test("toc sidebar renders with tocbot styling and data-toc-text label", async ({
   expect(tocDecor.listBorders.every((value) => value === "0px")).toBeTruthy();
 
   await page.getByRole("heading", { name: "Customizing Your Table of Contents" }).scrollIntoViewIfNeeded();
-  await expect.poll(async () => tocSidebar.locator(".toc-link.is-active-link").count()).toBeGreaterThan(0);
+  const activeLink = tocSidebar.locator(".toc-link.is-active-link").first();
+  await expect(activeLink).toBeVisible();
 
-  const activeDecor = await tocSidebar
-    .locator(".toc-link.is-active-link")
-    .first()
-    .evaluate((el) => {
-      const activeStyle = window.getComputedStyle(el);
-      const activeMarkerStyle = window.getComputedStyle(el, "::before");
-      return {
-        activeColor: activeStyle.color,
-        markerColor: activeMarkerStyle.backgroundColor,
-      };
-    });
-  expect(activeDecor.markerColor).toBe(activeDecor.activeColor);
+  await expect
+    .poll(
+      () =>
+        activeLink.evaluate((el) => {
+          const textColor = getComputedStyle(el).color;
+          const markerColor = getComputedStyle(el, "::before").backgroundColor;
+          return markerColor === textColor;
+        }),
+      { message: "The active TOC link and marker should match after the color transition" }
+    )
+    .toBe(true);
 });
 
 test("tailwind table engine provides search, pagination, and sorting in pretty tables", async ({ page }) => {
