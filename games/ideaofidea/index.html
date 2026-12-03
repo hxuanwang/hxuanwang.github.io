@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+    <meta name="theme-color" content="#111623">
+    <meta name="description" content="An interactive pixel-art work about making with ideas before knowing what they mean.">
+    <title>IDEA OF IDEA</title>
+    <script type="module" crossorigin src="/games/ideaofidea/assets/index-BVdR24I2.min.js"></script>
+    <link rel="stylesheet" crossorigin href="/games/ideaofidea/assets/index-Cso32Ulq.css">
+  </head>
+  <body>
+    <div id="root">
+      <main style="margin: 2rem; font: 1rem system-ui">
+        <noscript>Enable JavaScript to play IDEA OF IDEA.</noscript>
+        <p id="starting-hint">Opening the world…</p>
+        <p id="direct-file-hint" hidden>To play directly from a file, open the <a href="../index.html">top-level index.html</a> from the repository.</p>
+      </main>
+    </div>
+    <script>
+      if (location.protocol === 'file:' && !document.documentElement.hasAttribute('data-standalone')) {
+        document.getElementById('starting-hint').hidden = true
+        document.getElementById('direct-file-hint').hidden = false
+      }
+    </script>
+  </body>
+</html>

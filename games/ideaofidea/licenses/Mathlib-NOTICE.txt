@@ -1,0 +1,951 @@
+Mathlib declaration extracts and transformed metadata from commit 90d586a3d82a9821cf9b5c784a2743cbe1f65b0f.
+https://github.com/leanprover-community/mathlib4
+See the source links in IDEA for the original files.
+
+Copyright (c) 2014 Floris van Doorn (c) 2016 Microsoft Corporation. All rights reserved.
+Copyright (c) 2014 Floris van Doorn. All rights reserved.
+Copyright (c) 2014 Jeremy Avigad. All rights reserved.
+Copyright (c) 2014 Mario Carneiro. All rights reserved.
+Copyright (c) 2014 Microsoft Corporation. All rights reserved.
+Copyright (c) 2014 Parikshit Khanna. All rights reserved.
+Copyright (c) 2014 Robert Y. Lewis. All rights reserved.
+Copyright (c) 2015 Jeremy Avigad. All rights reserved.
+Copyright (c) 2015 Joseph Hua. All rights reserved.
+Copyright (c) 2015 Microsoft Corporation. All rights reserved.
+Copyright (c) 2015 Nathaniel Thomas. All rights reserved.
+Copyright (c) 2016 Jeremy Avigad. All rights reserved.
+Copyright (c) 2016 Johannes Hölzl. All rights reserved.
+Copyright (c) 2016 Leonardo de Moura. All rights reserved.
+Copyright (c) 2016 Microsoft Corporation. All rights reserved.
+Copyright (c) 2017 Johannes Hölzl. All rights reserved.
+Copyright (c) 2017 Kenny Lau. All rights reserved.
+Copyright (c) 2017 Kevin Buzzard. All rights reserved.
+Copyright (c) 2017 Kim Morrison. All rights reserved.
+Copyright (c) 2017 Mario Carneiro. All rights reserved.
+Copyright (c) 2017 Microsoft Corporation. All rights reserved.
+Copyright (c) 2017 Robert Y. Lewis. All rights reserved.
+Copyright (c) 2017 Simon Hudon. All rights reserved.
+Copyright (c) 2018 Alexander Bentkamp. All rights reserved.
+Copyright (c) 2018 Andreas Swerdlow. All rights reserved.
+Copyright (c) 2018 Andrew Yang. All rights reserved.
+Copyright (c) 2018 Anne Baanen. All rights reserved.
+Copyright (c) 2018 Chris Hughes. All rights reserved.
+Copyright (c) 2018 Ellen Arlt. All rights reserved.
+Copyright (c) 2018 Guy Leroy. All rights reserved.
+Copyright (c) 2018 Jan-David Salchow. All rights reserved.
+Copyright (c) 2018 Jeremy Avigad. All rights reserved.
+Copyright (c) 2018 Johan Commelin. All rights reserved.
+Copyright (c) 2018 Johannes Hölzl. All rights reserved.
+Copyright (c) 2018 Kenny Lau. All rights reserved.
+Copyright (c) 2018 Kevin Buzzard, Patrick Massot. All rights reserved.
+Copyright (c) 2018 Kim Morrison. All rights reserved.
+Copyright (c) 2018 Louis Carlin. All rights reserved.
+Copyright (c) 2018 Mario Carneiro, Kevin Buzzard. All rights reserved.
+Copyright (c) 2018 Mario Carneiro. All rights reserved.
+Copyright (c) 2018 Michael Jendrusch. All rights reserved.
+Copyright (c) 2018 Mitchell Rowett. All rights reserved.
+Copyright (c) 2018 Patrick Massot. All rights reserved.
+Copyright (c) 2018 Reid Barton. All rights reserved.
+Copyright (c) 2018 Robert Y. Lewis. All rights reserved.
+Copyright (c) 2018 Rohan Mitta. All rights reserved.
+Copyright (c) 2018 Sean Leather. All rights reserved.
+Copyright (c) 2018 Simon Hudon. All rights reserved.
+Copyright (c) 2018 Sébastien Gouëzel. All rights reserved.
+Copyright (c) 2018 Violeta Hernández Palacios, Mario Carneiro. All rights reserved.
+Copyright (c) 2019 Abhimanyu Pallavi Sudhir. All rights reserved.
+Copyright (c) 2019 Alexander Bentkamp. All rights reserved.
+Copyright (c) 2019 Amelia Livingston. All rights reserved.
+Copyright (c) 2019 Anne Baanen. All rights reserved.
+Copyright (c) 2019 Calle Sönne. All rights reserved.
+Copyright (c) 2019 Chris Hughes. All rights reserved.
+Copyright (c) 2019 Floris van Doorn. All rights reserved.
+Copyright (c) 2019 Gabriel Ebner. All rights reserved.
+Copyright (c) 2019 Jan-David Salchow. All rights reserved.
+Copyright (c) 2019 Jean Lo. All rights reserved.
+Copyright (c) 2019 Jeremy Avigad. All rights reserved.
+Copyright (c) 2019 Johan Commelin. All rights reserved.
+Copyright (c) 2019 Johannes Hölzl, Zhouhang Zhou. All rights reserved.
+Copyright (c) 2019 Johannes Hölzl. All rights reserved.
+Copyright (c) 2019 Kenny Lau, Chris Hughes. All rights reserved.
+Copyright (c) 2019 Kenny Lau. All rights reserved.
+Copyright (c) 2019 Kevin Buzzard. All rights reserved.
+Copyright (c) 2019 Kevin Kappelmann. All rights reserved.
+Copyright (c) 2019 Kim Morrison, Adam Topaz. All rights reserved.
+Copyright (c) 2019 Kim Morrison, Bhavik Mehta. All rights reserved.
+Copyright (c) 2019 Kim Morrison. All rights reserved.
+Copyright (c) 2019 Mario Carneiro. All rights reserved.
+Copyright (c) 2019 Michael Howes. All rights reserved.
+Copyright (c) 2019 Microsoft Corporation. All rights reserved.
+Copyright (c) 2019 Minchao Wu. All rights reserved.
+Copyright (c) 2019 Neil Strickland. All rights reserved.
+Copyright (c) 2019 Oliver Nash. All rights reserved.
+Copyright (c) 2019 Patrick Massot. All rights reserved.
+Copyright (c) 2019 Reid Barton. All rights reserved.
+Copyright (c) 2019 Riccardo Brasca. All rights reserved.
+Copyright (c) 2019 Robert A. Spencer. All rights reserved.
+Copyright (c) 2019 Rohan Mitta. All rights reserved.
+Copyright (c) 2019 Simon Hudon. All rights reserved.
+Copyright (c) 2019 Sébastien Gouëzel. All rights reserved.
+Copyright (c) 2019 Yury Kudryashov. All rights reserved.
+Copyright (c) 2019 Zhouhang Zhou. All rights reserved.
+Copyright (c) 2019 mathlib community. All rights reserved.
+Copyright (c) 2020 Aaron Anderson, Jalex Stark, Kyle Miller. All rights reserved.
+Copyright (c) 2020 Aaron Anderson, Jalex Stark. All rights reserved.
+Copyright (c) 2020 Aaron Anderson. All rights reserved.
+Copyright (c) 2020 Adam Topaz. All rights reserved.
+Copyright (c) 2020 Alena Gusakov. All rights reserved.
+Copyright (c) 2020 Alexander Bentkamp, Sébastien Gouëzel. All rights reserved.
+Copyright (c) 2020 Alexander Bentkamp. All rights reserved.
+Copyright (c) 2020 Anatole Dedecker. All rights reserved.
+Copyright (c) 2020 Anne Baanen. All rights reserved.
+Copyright (c) 2020 Ashvni Narayanan. All rights reserved.
+Copyright (c) 2020 Bhavik Mehta, Edward Ayers, Thomas Read. All rights reserved.
+Copyright (c) 2020 Bhavik Mehta, Edward Ayers. All rights reserved.
+Copyright (c) 2020 Bhavik Mehta. All rights reserved.
+Copyright (c) 2020 Chris Hughes. All rights reserved.
+Copyright (c) 2020 Damiano Testa. All rights reserved.
+Copyright (c) 2020 David Wärn. All rights reserved.
+Copyright (c) 2020 Devon Tuma. All rights reserved.
+Copyright (c) 2020 Eric Wieser. All rights reserved.
+Copyright (c) 2020 Floris van Doorn. All rights reserved.
+Copyright (c) 2020 Fox Thomson. All rights reserved.
+Copyright (c) 2020 Frédéric Dupuis. All rights reserved.
+Copyright (c) 2020 Google LLC. All rights reserved.
+Copyright (c) 2020 Hanting Zhang. All rights reserved.
+Copyright (c) 2020 Heather Macbeth. All rights reserved.
+Copyright (c) 2020 Jalex Stark. All rights reserved.
+Copyright (c) 2020 James Arthur. All rights reserved.
+Copyright (c) 2020 Jean Lo, Yury Kudryashov. All rights reserved.
+Copyright (c) 2020 Jean Lo. All rights reserved.
+Copyright (c) 2020 Jeremy Avigad. All rights reserved.
+Copyright (c) 2020 Johan Commelin, Damiano Testa. All rights reserved.
+Copyright (c) 2020 Johan Commelin, Robert Y. Lewis. All rights reserved.
+Copyright (c) 2020 Johan Commelin. All rights reserved.
+Copyright (c) 2020 Joseph Myers. All rights reserved.
+Copyright (c) 2020 Jujian Zhang. All rights reserved.
+Copyright (c) 2020 Kenji Nakagawa. All rights reserved.
+Copyright (c) 2020 Kenny Lau. All rights reserved.
+Copyright (c) 2020 Kevin Buzzard, Bhavik Mehta. All rights reserved.
+Copyright (c) 2020 Kevin Buzzard. All rights reserved.
+Copyright (c) 2020 Kevin Kappelmann. All rights reserved.
+Copyright (c) 2020 Kexing Ying and Kevin Buzzard. All rights reserved.
+Copyright (c) 2020 Kexing Ying. All rights reserved.
+Copyright (c) 2020 Kim Morrison, Bhavik Mehta. All rights reserved.
+Copyright (c) 2020 Kim Morrison. All rights reserved.
+Copyright (c) 2020 Kyle Miller. All rights reserved.
+Copyright (c) 2020 Mario Carneiro. All rights reserved.
+Copyright (c) 2020 Markus Himmel. All rights reserved.
+Copyright (c) 2020 Mathieu Guay-Paquet. All rights reserved.
+Copyright (c) 2020 Nicolò Cavalleri. All rights reserved.
+Copyright (c) 2020 Oliver Nash. All rights reserved.
+Copyright (c) 2020 Patrick Massot. All rights reserved.
+Copyright (c) 2020 Patrick Stevens. All rights reserved.
+Copyright (c) 2020 Paul van Wamelen. All rights reserved.
+Copyright (c) 2020 Pim Spelier, Daan van Gent. All rights reserved.
+Copyright (c) 2020 Riccardo Brasca. All rights reserved.
+Copyright (c) 2020 Robert Y. Lewis. All rights reserved.
+Copyright (c) 2020 Ruben Van de Velde. All rights reserved.
+Copyright (c) 2020 Rémy Degenne. All rights reserved.
+Copyright (c) 2020 Shing Tak Lam. All rights reserved.
+Copyright (c) 2020 Simon Hudon. All rights reserved.
+Copyright (c) 2020 Sébastien Gouëzel. All rights reserved.
+Copyright (c) 2020 Thomas Browning and Patrick Lutz. All rights reserved.
+Copyright (c) 2020 Thomas Browning, Patrick Lutz. All rights reserved.
+Copyright (c) 2020 Thomas Browning. All rights reserved.
+Copyright (c) 2020 Wojciech Nawrocki. All rights reserved.
+Copyright (c) 2020 Yury Kudryashov, Anne Baanen. All rights reserved.
+Copyright (c) 2020 Yury Kudryashov. All rights reserved.
+Copyright (c) 2020 Zhangir Azerbayev. All rights reserved.
+Copyright (c) 2020 Zhouhang Zhou. All rights reserved.
+Copyright (c) 2021 Aaron Anderson, Jesse Michael Han, Floris van Doorn. All rights reserved.
+Copyright (c) 2021 Aaron Anderson, Yaël Dillies. All rights reserved.
+Copyright (c) 2021 Aaron Anderson. All rights reserved.
+Copyright (c) 2021 Adam Topaz. All rights reserved.
+Copyright (c) 2021 Alena Gusakov, Bhavik Mehta, Kyle Miller. All rights reserved.
+Copyright (c) 2021 Alena Gusakov. All rights reserved.
+Copyright (c) 2021 Alex Kontorovich and Heather Macbeth and Marc Masdeu. All rights reserved.
+Copyright (c) 2021 Alex Kontorovich, Heather Macbeth. All rights reserved.
+Copyright (c) 2021 Alex Zhao. All rights reserved.
+Copyright (c) 2021 Alexander Bentkamp. All rights reserved.
+Copyright (c) 2021 Anatole Dedecker. All rights reserved.
+Copyright (c) 2021 Andrew Yang. All rights reserved.
+Copyright (c) 2021 Anne Baanen. All rights reserved.
+Copyright (c) 2021 Arthur Paulino. All rights reserved.
+Copyright (c) 2021 Ashvni Narayanan. All rights reserved.
+Copyright (c) 2021 Ashwin Iyengar. All rights reserved.
+Copyright (c) 2021 Benjamin Davidson. All rights reserved.
+Copyright (c) 2021 Bhavik Mehta, Yaël Dillies. All rights reserved.
+Copyright (c) 2021 Bhavik Mehta. All rights reserved.
+Copyright (c) 2021 Bolton Bailey. All rights reserved.
+Copyright (c) 2021 Bryan Gin-ge Chen. All rights reserved.
+Copyright (c) 2021 Chris Birkbeck. All rights reserved.
+Copyright (c) 2021 Chris Hughes. All rights reserved.
+Copyright (c) 2021 Christopher Hoskin. All rights reserved.
+Copyright (c) 2021 Damiano Testa. All rights reserved.
+Copyright (c) 2021 David Wärn,. All rights reserved.
+Copyright (c) 2021 David Wärn. All rights reserved.
+Copyright (c) 2021 Devon Tuma. All rights reserved.
+Copyright (c) 2021 Eric Rodriguez. All rights reserved.
+Copyright (c) 2021 Eric Weiser. All rights reserved.
+Copyright (c) 2021 Eric Wieser. All rights reserved.
+Copyright (c) 2021 Filippo A. E. Nuccio. All rights reserved.
+Copyright (c) 2021 Floris van Doorn. All rights reserved.
+Copyright (c) 2021 Fox Thomson. All rights reserved.
+Copyright (c) 2021 François Sunatori. All rights reserved.
+Copyright (c) 2021 Frédéric Dupuis. All rights reserved.
+Copyright (c) 2021 Gabriel Moise. All rights reserved.
+Copyright (c) 2021 Hanting Zhang. All rights reserved.
+Copyright (c) 2021 Heather Macbeth. All rights reserved.
+Copyright (c) 2021 Henry Swanson. All rights reserved.
+Copyright (c) 2021 Hunter Monroe. All rights reserved.
+Copyright (c) 2021 Ivan Sadofschi Costa. All rights reserved.
+Copyright (c) 2021 Jakob Scholbach. All rights reserved.
+Copyright (c) 2021 Jakob von Raumer. All rights reserved.
+Copyright (c) 2021 Jireh Loreaux. All rights reserved.
+Copyright (c) 2021 Johan Commelin. All rights reserved.
+Copyright (c) 2021 Jordan Brown, Thomas Browning, Patrick Lutz. All rights reserved.
+Copyright (c) 2021 Joseph Myers. All rights reserved.
+Copyright (c) 2021 Joël Riou. All rights reserved.
+Copyright (c) 2021 Jujian Zhang. All rights reserved.
+Copyright (c) 2021 Julian Kuelshammer. All rights reserved.
+Copyright (c) 2021 Junyan Xu. All rights reserved.
+Copyright (c) 2021 Justus Springer. All rights reserved.
+Copyright (c) 2021 Kalle Kytölä. All rights reserved.
+Copyright (c) 2021 Kevin Buzzard. All rights reserved.
+Copyright (c) 2021 Kexing Ying. All rights reserved.
+Copyright (c) 2021 Kim Morrison. All rights reserved.
+Copyright (c) 2021 Kyle Miller. All rights reserved.
+Copyright (c) 2021 Lu-Ming Zhang. All rights reserved.
+Copyright (c) 2021 Luke Kershaw. All rights reserved.
+Copyright (c) 2021 Manuel Candales. All rights reserved.
+Copyright (c) 2021 Mario Carneiro. All rights reserved.
+Copyright (c) 2021 Mark Lavrentyev. All rights reserved.
+Copyright (c) 2021 Markus Himmel. All rights reserved.
+Copyright (c) 2021 Martin Dvorak. All rights reserved.
+Copyright (c) 2021 Martin Zinkevich. All rights reserved.
+Copyright (c) 2021 María Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2021 Nicolò Cavalleri. All rights reserved.
+Copyright (c) 2021 Noam Atar. All rights reserved.
+Copyright (c) 2021 Oliver Nash. All rights reserved.
+Copyright (c) 2021 Patrick Lutz. All rights reserved.
+Copyright (c) 2021 Patrick Massot. All rights reserved.
+Copyright (c) 2021 Patrick Stevens. All rights reserved.
+Copyright (c) 2021 Peter Nelson. All rights reserved.
+Copyright (c) 2021 Praneeth Kolichala. All rights reserved.
+Copyright (c) 2021 Riccardo Brasca. All rights reserved.
+Copyright (c) 2021 Roberto Alvarez. All rights reserved.
+Copyright (c) 2021 Rémy Degenne. All rights reserved.
+Copyright (c) 2021 Shing Tak Lam. All rights reserved.
+Copyright (c) 2021 Stuart Presnell. All rights reserved.
+Copyright (c) 2021 Sébastien Gouëzel. All rights reserved.
+Copyright (c) 2021 Thomas Browning. All rights reserved.
+Copyright (c) 2021 Vladimir Goryachev. All rights reserved.
+Copyright (c) 2021 Yakov Pechersky. All rights reserved.
+Copyright (c) 2021 Yaël Dillies, Bhavik Mehta. All rights reserved.
+Copyright (c) 2021 Yaël Dillies. All rights reserved.
+Copyright (c) 2021 Yourong Zang. All rights reserved.
+Copyright (c) 2021 Yuma Mizuno. All rights reserved.
+Copyright (c) 2021 Yury Kudryashov, Yaël Dillies. All rights reserved.
+Copyright (c) 2021 Yury Kudryashov. All rights reserved.
+Copyright (c) 2022 Aaron Anderson. All rights reserved.
+Copyright (c) 2022 Adam Topaz. All rights reserved.
+Copyright (c) 2022 Alex J. Best, Yaël Dillies. All rights reserved.
+Copyright (c) 2022 Alex J. Best. All rights reserved.
+Copyright (c) 2022 Alex Kontorovich. All rights reserved.
+Copyright (c) 2022 Alexander Bentkamp. All rights reserved.
+Copyright (c) 2022 Amelia Livingston. All rights reserved.
+Copyright (c) 2022 Anand Rao, Rémi Bottinelli. All rights reserved.
+Copyright (c) 2022 Anatole Dedecker. All rights reserved.
+Copyright (c) 2022 Andrew Yang. All rights reserved.
+Copyright (c) 2022 Anne Baanen. All rights reserved.
+Copyright (c) 2022 Antoine Chambert-Loir. All rights reserved.
+Copyright (c) 2022 Antoine Labelle, Rémi Bottinelli. All rights reserved.
+Copyright (c) 2022 Antoine Labelle. All rights reserved.
+Copyright (c) 2022 Apurva Nakade. All rights reserved.
+Copyright (c) 2022 Bhavik Mehta, Yaël Dillies. All rights reserved.
+Copyright (c) 2022 Bhavik Mehta. All rights reserved.
+Copyright (c) 2022 Bolton Bailey. All rights reserved.
+Copyright (c) 2022 Chris Birkbeck. All rights reserved.
+Copyright (c) 2022 Chris Hughes. All rights reserved.
+Copyright (c) 2022 Christopher Hoskin. All rights reserved.
+Copyright (c) 2022 Cuma Kökmen. All rights reserved.
+Copyright (c) 2022 Dagur Asgeirsson. All rights reserved.
+Copyright (c) 2022 Damiano Testa. All rights reserved.
+Copyright (c) 2022 Daniel Roca González. All rights reserved.
+Copyright (c) 2022 David Kurniadi Angdinata. All rights reserved.
+Copyright (c) 2022 David Loeffler. All rights reserved.
+Copyright (c) 2022 Eric Rodriguez. All rights reserved.
+Copyright (c) 2022 Eric Wieser. All rights reserved.
+Copyright (c) 2022 Felix Weilacher. All rights reserved.
+Copyright (c) 2022 Filippo A. E. Nuccio Mortarino Majno di Capriglio. All rights reserved.
+Copyright (c) 2022 Floris van Doorn, Heather Macbeth. All rights reserved.
+Copyright (c) 2022 Floris van Doorn. All rights reserved.
+Copyright (c) 2022 Frédéric Dupuis. All rights reserved.
+Copyright (c) 2022 George Peter Banyard, Yaël Dillies, Kyle Miller. All rights reserved.
+Copyright (c) 2022 Hans Parshall. All rights reserved.
+Copyright (c) 2022 Hanting Zhang. All rights reserved.
+Copyright (c) 2022 Heather Macbeth. All rights reserved.
+Copyright (c) 2022 Henrik Böving. All rights reserved.
+Copyright (c) 2022 Ivan Sadofschi Costa. All rights reserved.
+Copyright (c) 2022 Iván Renison. All rights reserved.
+Copyright (c) 2022 Jake Levinson. All rights reserved.
+Copyright (c) 2022 Jakob von Raumer. All rights reserved.
+Copyright (c) 2022 Jesse Reimann. All rights reserved.
+Copyright (c) 2022 Jiale Miao. All rights reserved.
+Copyright (c) 2022 Jireh Loreaux. All rights reserved.
+Copyright (c) 2022 Joachim Breitner. All rights reserved.
+Copyright (c) 2022 Joanna Choules. All rights reserved.
+Copyright (c) 2022 Jon Eugster. All rights reserved.
+Copyright (c) 2022 Joseph Hua. All rights reserved.
+Copyright (c) 2022 Joseph Myers. All rights reserved.
+Copyright (c) 2022 Joël Riou. All rights reserved.
+Copyright (c) 2022 Jujian Zhang. All rights reserved.
+Copyright (c) 2022 Julian Berman. All rights reserved.
+Copyright (c) 2022 Julian Kuelshammer. All rights reserved.
+Copyright (c) 2022 Junyan Xu. All rights reserved.
+Copyright (c) 2022 Justin Thomas. All rights reserved.
+Copyright (c) 2022 Kalle Kytölä. All rights reserved.
+Copyright (c) 2022 Kexing Ying. All rights reserved.
+Copyright (c) 2022 Kim Morrison. All rights reserved.
+Copyright (c) 2022 Kyle Miller, Adam Topaz, Rémi Bottinelli, Junyan Xu. All rights reserved.
+Copyright (c) 2022 Kyle Miller. All rights reserved.
+Copyright (c) 2022 Markus Himmel. All rights reserved.
+Copyright (c) 2022 María Inés de Frutos-Fernández, Yaël Dillies. All rights reserved.
+Copyright (c) 2022 María Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2022 Matej Penciak. All rights reserved.
+Copyright (c) 2022 Michael Blyth. All rights reserved.
+Copyright (c) 2022 Michael Stoll. All rights reserved.
+Copyright (c) 2022 Michail Karatarakis. All rights reserved.
+Copyright (c) 2022 Moritz Doll. All rights reserved.
+Copyright (c) 2022 Moritz Firsching. All rights reserved.
+Copyright (c) 2022 Nicolò Cavalleri. All rights reserved.
+Copyright (c) 2022 Niels Voss. All rights reserved.
+Copyright (c) 2022 Oliver Nash. All rights reserved.
+Copyright (c) 2022 Patrick Massot. All rights reserved.
+Copyright (c) 2022 Paul A. Reichert. All rights reserved.
+Copyright (c) 2022 Paul Reichert. All rights reserved.
+Copyright (c) 2022 Pierre-Alexandre Bazin. All rights reserved.
+Copyright (c) 2022 Pim Otte. All rights reserved.
+Copyright (c) 2022 Praneeth Kolichala. All rights reserved.
+Copyright (c) 2022 Riccardo Brasca. All rights reserved.
+Copyright (c) 2022 Richard M. Hill. All rights reserved.
+Copyright (c) 2022 Rishikesh Vaishnav. All rights reserved.
+Copyright (c) 2022 Robert Y. Lewis. All rights reserved.
+Copyright (c) 2022 Rémi Bottinelli. All rights reserved.
+Copyright (c) 2022 Rémy Degenne, Kexing Ying. All rights reserved.
+Copyright (c) 2022 Rémy Degenne. All rights reserved.
+Copyright (c) 2022 Sam van Gool and Jake Levinson. All rights reserved.
+Copyright (c) 2022 Sebastian Monnet. All rights reserved.
+Copyright (c) 2022 Siddhartha Prasad, Yaël Dillies. All rights reserved.
+Copyright (c) 2022 Stuart Presnell. All rights reserved.
+Copyright (c) 2022 Sébastien Gouëzel. All rights reserved.
+Copyright (c) 2022 Thomas Browning. All rights reserved.
+Copyright (c) 2022 Vincent Beffara. All rights reserved.
+Copyright (c) 2022 Violeta Hernández Palacios. All rights reserved.
+Copyright (c) 2022 Wrenna Robson. All rights reserved.
+Copyright (c) 2022 Xavier Roblot. All rights reserved.
+Copyright (c) 2022 Yakov Pechersky. All rights reserved.
+Copyright (c) 2022 Yaël Dillies, Bhavik Mehta. All rights reserved.
+Copyright (c) 2022 Yaël Dillies, Ella Yu. All rights reserved.
+Copyright (c) 2022 Yaël Dillies, Junyan Xu. All rights reserved.
+Copyright (c) 2022 Yaël Dillies, Sara Rousta. All rights reserved.
+Copyright (c) 2022 Yaël Dillies, Violeta Hernández Palacios. All rights reserved.
+Copyright (c) 2022 Yaël Dillies. All rights reserved.
+Copyright (c) 2022 Yuma Mizuno. All rights reserved.
+Copyright (c) 2022 Yury Kudryashov. All rights reserved.
+Copyright (c) 2022 Yuyang Zhao. All rights reserved.
+Copyright (c) 2022 Zhouhang Zhou. All rights reserved.
+Copyright (c) 2023 Adam Topaz. All rights reserved.
+Copyright (c) 2023 Adomas Baliuka. All rights reserved.
+Copyright (c) 2023 Adrian Wüthrich. All rights reserved.
+Copyright (c) 2023 Alex Keizer. All rights reserved.
+Copyright (c) 2023 Alex Meiburg. All rights reserved.
+Copyright (c) 2023 Ali Ramsey. All rights reserved.
+Copyright (c) 2023 Amelia Livingston. All rights reserved.
+Copyright (c) 2023 Anatole Dedecker. All rights reserved.
+Copyright (c) 2023 Andrea Laretto. All rights reserved.
+Copyright (c) 2023 Andrew Yang, Patrick Lutz. All rights reserved.
+Copyright (c) 2023 Andrew Yang. All rights reserved.
+Copyright (c) 2023 Anne Baanen, Sam van Gool, Leo Mayer, Brendan Murphy. All rights reserved.
+Copyright (c) 2023 Antoine Chambert-Loir and María Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2023 Antoine Chambert-Loir. All rights reserved.
+Copyright (c) 2023 Antoine Labelle. All rights reserved.
+Copyright (c) 2023 Apurva Nakade. All rights reserved.
+Copyright (c) 2023 Ashvni Narayanan. All rights reserved.
+Copyright (c) 2023 Bhavik Mehta, Rishi Mehta, Linus Sommer. All rights reserved.
+Copyright (c) 2023 Bhavik Mehta. All rights reserved.
+Copyright (c) 2023 Bolton Bailey. All rights reserved.
+Copyright (c) 2023 Chris Hughes. All rights reserved.
+Copyright (c) 2023 Christian Merten. All rights reserved.
+Copyright (c) 2023 Christopher Hoskin. All rights reserved.
+Copyright (c) 2023 Claus Clausen. All rights reserved.
+Copyright (c) 2023 Dagur Asgeirsson. All rights reserved.
+Copyright (c) 2023 Damiano Testa. All rights reserved.
+Copyright (c) 2023 David Loeffler. All rights reserved.
+Copyright (c) 2023 Emily Witt. All rights reserved.
+Copyright (c) 2023 Eric Wieser. All rights reserved.
+Copyright (c) 2023 Felix Weilacher. All rights reserved.
+Copyright (c) 2023 Floris van Doorn. All rights reserved.
+Copyright (c) 2023 Frédéric Dupuis. All rights reserved.
+Copyright (c) 2023 Geoffrey Irving. All rights reserved.
+Copyright (c) 2023 Hanneke Wiersema. All rights reserved.
+Copyright (c) 2023 Heather Macbeth. All rights reserved.
+Copyright (c) 2023 Igor Khavkine. All rights reserved.
+Copyright (c) 2023 Iván Renison. All rights reserved.
+Copyright (c) 2023 Jake Levinson. All rights reserved.
+Copyright (c) 2023 Jakob von Raumer. All rights reserved.
+Copyright (c) 2023 Jason Yuen. All rights reserved.
+Copyright (c) 2023 Jeremy Tan. All rights reserved.
+Copyright (c) 2023 Jireh Loreaux. All rights reserved.
+Copyright (c) 2023 Johan Commelin. All rights reserved.
+Copyright (c) 2023 Jon Eugster. All rights reserved.
+Copyright (c) 2023 Jonas van der Schaaf. All rights reserved.
+Copyright (c) 2023 Josha Dekker. All rights reserved.
+Copyright (c) 2023 Joël Riou. All rights reserved.
+Copyright (c) 2023 Jujian Zhang. All rights reserved.
+Copyright (c) 2023 Junyan Xu, Antoine Chambert-Loir. All rights reserved.
+Copyright (c) 2023 Junyan Xu. All rights reserved.
+Copyright (c) 2023 Jz Pan. All rights reserved.
+Copyright (c) 2023 Kalle Kytölä. All rights reserved.
+Copyright (c) 2023 Kevin Buzzard. All rights reserved.
+Copyright (c) 2023 Kexing Ying. All rights reserved.
+Copyright (c) 2023 Kim Morrison. All rights reserved.
+Copyright (c) 2023 Kyle Miller, Rémi Bottinelli. All rights reserved.
+Copyright (c) 2023 Kyle Miller. All rights reserved.
+Copyright (c) 2023 Lawrence Wu. All rights reserved.
+Copyright (c) 2023 Lean FRO LLC. All rights reserved.
+Copyright (c) 2023 Luke Mantle. All rights reserved.
+Copyright (c) 2023 Mark Andrew Gerads. All rights reserved.
+Copyright (c) 2023 Markus Himmel. All rights reserved.
+Copyright (c) 2023 Martin Dvorak. All rights reserved.
+Copyright (c) 2023 María Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2023 Matias Heikkilä. All rights reserved.
+Copyright (c) 2023 Matthew Robert Ballard. All rights reserved.
+Copyright (c) 2023 Michael Rothgang. All rights reserved.
+Copyright (c) 2023 Michael Stoll. All rights reserved.
+Copyright (c) 2023 Miyahara Kō. All rights reserved.
+Copyright (c) 2023 Mohanad ahmed. All rights reserved.
+Copyright (c) 2023 Moritz Doll. All rights reserved.
+Copyright (c) 2023 Moritz Firsching. All rights reserved.
+Copyright (c) 2023 Newell Jensen. All rights reserved.
+Copyright (c) 2023 Oliver Nash. All rights reserved.
+Copyright (c) 2023 Patrick Massot. All rights reserved.
+Copyright (c) 2023 Paul Reichert. All rights reserved.
+Copyright (c) 2023 Peter Nelson. All rights reserved.
+Copyright (c) 2023 Richard M. Hill. All rights reserved.
+Copyright (c) 2023 Rémi Bottinelli. All rights reserved.
+Copyright (c) 2023 Rémy Degenne. All rights reserved.
+Copyright (c) 2023 Scott Carnahan. All rights reserved.
+Copyright (c) 2023 Shogo Saito. All rights reserved.
+Copyright (c) 2023 Sophie Morel. All rights reserved.
+Copyright (c) 2023 Sébastien Gouëzel. All rights reserved.
+Copyright (c) 2023 Thomas Browning. All rights reserved.
+Copyright (c) 2023 Wen Yang. All rights reserved.
+Copyright (c) 2023 Winston Yin. All rights reserved.
+Copyright (c) 2023 Wrenna Robson. All rights reserved.
+Copyright (c) 2023 Xavier Généreux. All rights reserved.
+Copyright (c) 2023 Xavier Roblot. All rights reserved.
+Copyright (c) 2023 Yaël Dilies. All rights reserved.
+Copyright (c) 2023 Yaël Dillies, Bhavik Mehta. All rights reserved.
+Copyright (c) 2023 Yaël Dillies, Chenyi Li. All rights reserved.
+Copyright (c) 2023 Yaël Dillies, Christopher Hoskin. All rights reserved.
+Copyright (c) 2023 Yaël Dillies, Mitchell Horner. All rights reserved.
+Copyright (c) 2023 Yaël Dillies, Vladimir Ivanov. All rights reserved.
+Copyright (c) 2023 Yaël Dillies. All rights reserved.
+Copyright (c) 2023 Yuma Mizuno. All rights reserved.
+Copyright (c) 2023 Yury Kudryashov. All rights reserved.
+Copyright (c) 2023 Yuyang Zhao. All rights reserved.
+Copyright (c) 2023 Ziyu Wang. All rights reserved.
+Copyright (c) 2024 Ali Ramsey. All rights reserved.
+Copyright (c) 2024 Alvan Caleb Arulandu. All rights reserved.
+Copyright (c) 2024 Alvaro Belmonte. All rights reserved.
+Copyright (c) 2024 Amelia Livingston. All rights reserved.
+Copyright (c) 2024 Anatole Dedeker. All rights reserved.
+Copyright (c) 2024 Andrew Yang, Qi Ge, Christian Merten. All rights reserved.
+Copyright (c) 2024 Andrew Yang, Yaël Dillies, Javier López-Contreras, Daniel Funck, Junyan Xu.
+Copyright (c) 2024 Andrew Yang, Yaël Dillies, Javier López-Contreras. All rights reserved.
+Copyright (c) 2024 Andrew Yang. All rights reserved.
+Copyright (c) 2024 Anne Baanen. All rights reserved.
+Copyright (c) 2024 Antoine Chambert-Loir & María-Inés de Frutos—Fernández. All rights reserved.
+Copyright (c) 2024 Antoine Chambert-Loir, María Inés de Frutos Fernandez. All rights reserved.
+Copyright (c) 2024 Antoine Chambert-Loir, María Inés de Frutos Fernández. All rights reserved.
+Copyright (c) 2024 Antoine Chambert-Loir, María Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2024 Antoine Chambert-Loir. All rights reserved.
+Copyright (c) 2024 Arend Mellendijk. All rights reserved.
+Copyright (c) 2024 Artie Khovanov. All rights reserved.
+Copyright (c) 2024 Ben Eltschig. All rights reserved.
+Copyright (c) 2024 Bhavik Mehta. All rights reserved.
+Copyright (c) 2024 Bingyu Xia. All rights reserved.
+Copyright (c) 2024 Bjørn Kjos-Hanssen. All rights reserved.
+Copyright (c) 2024 Bolton Bailey. All rights reserved.
+Copyright (c) 2024 Brendan Murphy. All rights reserved.
+Copyright (c) 2024 Calle Sönne. All rights reserved.
+Copyright (c) 2024 Charlie Conneen. All rights reserved.
+Copyright (c) 2024 Ching-Tsun Chou, Chris Wong, Yaël Dillies. All rights reserved.
+Copyright (c) 2024 Chris Birkbeck. All rights reserved.
+Copyright (c) 2024 Christian Krause. All rights reserved.
+Copyright (c) 2024 Christian Merten, Andrew Yang. All rights reserved.
+Copyright (c) 2024 Christian Merten. All rights reserved.
+Copyright (c) 2024 Christopher Hoskin. All rights reserved.
+Copyright (c) 2024 Colin Jones. All rights reserved.
+Copyright (c) 2024 Colva Roney-Dougal. All rights reserved.
+Copyright (c) 2024 Dagur Asgeirsson. All rights reserved.
+Copyright (c) 2024 Damien Thomine. All rights reserved.
+Copyright (c) 2024 Daniel Carranza. All rights reserved.
+Copyright (c) 2024 Daniel Weber. All rights reserved.
+Copyright (c) 2024 David Ang. All rights reserved.
+Copyright (c) 2024 David Kurniadi Angdinata. All rights reserved.
+Copyright (c) 2024 David Loeffler. All rights reserved.
+Copyright (c) 2024 Dexin Zhang. All rights reserved.
+Copyright (c) 2024 Edward Watine. All rights reserved.
+Copyright (c) 2024 Elliot Dean Young and Jiazhen Xia. All rights reserved.
+Copyright (c) 2024 Emily Riehl. All rights reserved.
+Copyright (c) 2024 Eric Wieser. All rights reserved.
+Copyright (c) 2024 Etienne Marion. All rights reserved.
+Copyright (c) 2024 Fabrizio Barroero. All rights reserved.
+Copyright (c) 2024 Fangming Li. All rights reserved.
+Copyright (c) 2024 Felix Weilacher. All rights reserved.
+Copyright (c) 2024 Florent Schaffhauser. All rights reserved.
+Copyright (c) 2024 Floris van Doorn and Hannah Scholz. All rights reserved.
+Copyright (c) 2024 Floris van Doorn. All rights reserved.
+Copyright (c) 2024 Frédéric Dupuis. All rights reserved.
+Copyright (c) 2024 Frédéric Marbach. All rights reserved.
+Copyright (c) 2024 Gabin Kolly. All rights reserved.
+Copyright (c) 2024 Gareth Ma. All rights reserved.
+Copyright (c) 2024 Geno Racklin Asher. All rights reserved.
+Copyright (c) 2024 Google. All rights reserved.
+Copyright (c) 2024 Haitian Wang. All rights reserved.
+Copyright (c) 2024 Hannah Fechtner. All rights reserved.
+Copyright (c) 2024 Ian Jauslin and Alex Kontorovich. All rights reserved.
+Copyright (c) 2024 Ira Fesefeldt. All rights reserved.
+Copyright (c) 2024 Iván Renison, Bhavik Mehta. All rights reserved.
+Copyright (c) 2024 Jack McKoen. All rights reserved.
+Copyright (c) 2024 Jakob Stiefel. All rights reserved.
+Copyright (c) 2024 Jakob von Raumer. All rights reserved.
+Copyright (c) 2024 James Sundstrom. All rights reserved.
+Copyright (c) 2024 Jana Göken. All rights reserved.
+Copyright (c) 2024 Jeremy Tan. All rights reserved.
+Copyright (c) 2024 Jiedong Jiang. All rights reserved.
+Copyright (c) 2024 Jineon Baek and Seewoo Lee. All rights reserved.
+Copyright (c) 2024 Jineon Baek, Seewoo Lee. All rights reserved.
+Copyright (c) 2024 Jireh Loreaux. All rights reserved.
+Copyright (c) 2024 Johan Commelin. All rights reserved.
+Copyright (c) 2024 John Talbot and Lian Bremner Tattersall. All rights reserved.
+Copyright (c) 2024 Jon Bannon. All rights reserved.
+Copyright (c) 2024 Josha Dekker. All rights reserved.
+Copyright (c) 2024 Jovan Gerbscheid. All rights reserved.
+Copyright (c) 2024 Joël Riou. All rights reserved.
+Copyright (c) 2024 Judith Ludwig, Christian Merten. All rights reserved.
+Copyright (c) 2024 Judith Ludwig, Florent Schaffhauser. All rights reserved.
+Copyright (c) 2024 Jujian Zhang. All rights reserved.
+Copyright (c) 2024 Jujian. All rights reserved.
+Copyright (c) 2024 Junyan Xu. All rights reserved.
+Copyright (c) 2024 Jz Pan. All rights reserved.
+Copyright (c) 2024 Kalle Kytölä. All rights reserved.
+Copyright (c) 2024 Kevin Buzzard. All rights reserved.
+Copyright (c) 2024 Kexing Ying. All rights reserved.
+Copyright (c) 2024 Kyle Miller, Jack Cheverton. All rights reserved.
+Copyright (c) 2024 Lagrange Mathematics and Computing Research Center. All rights reserved.
+Copyright (c) 2024 Lean FRO LLC. All rights reserved.
+Copyright (c) 2024 Lucas Whitfield. All rights reserved.
+Copyright (c) 2024 Mario Carneiro and Emily Riehl. All rights reserved.
+Copyright (c) 2024 Mario Carneiro. All rights reserved.
+Copyright (c) 2024 Markus Himmel. All rights reserved.
+Copyright (c) 2024 Martin Dvorak. All rights reserved.
+Copyright (c) 2024 María Inés de Frutos Fernández. All rights reserved.
+Copyright (c) 2024 María Inés de Frutos-Fernández, Filippo A. E. Nuccio. All rights reserved.
+Copyright (c) 2024 María Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2024 Michael Rothgang. All rights reserved.
+Copyright (c) 2024 Michael Stoll. All rights reserved.
+Copyright (c) 2024 Michail Karatarakis. All rights reserved.
+Copyright (c) 2024 Mitchell Lee. All rights reserved.
+Copyright (c) 2024 Moritz Doll. All rights reserved.
+Copyright (c) 2024 Moritz Firsching. All rights reserved.
+Copyright (c) 2024 Nailin Guan. All rights reserved.
+Copyright (c) 2024 Newell Jensen. All rights reserved.
+Copyright (c) 2024 Nick Ward. All rights reserved.
+Copyright (c) 2024 Nicolas Rolland. All rights reserved.
+Copyright (c) 2024 Oliver Nash. All rights reserved.
+Copyright (c) 2024 Paul Lezeau. All rights reserved.
+Copyright (c) 2024 Paul Reichert. All rights reserved.
+Copyright (c) 2024 Peter Nelson. All rights reserved.
+Copyright (c) 2024 Pieter Cuijpers. All rights reserved.
+Copyright (c) 2024 Pim Otte. All rights reserved.
+Copyright (c) 2024 Qi Ge, Christian Merten, Andrew Yang. All rights reserved.
+Copyright (c) 2024 Quang Dao. All rights reserved.
+Copyright (c) 2024 Riccardo Brasca. All rights reserved.
+Copyright (c) 2024 Rida Hamadani. All rights reserved.
+Copyright (c) 2024 Robert Maxton. All rights reserved.
+Copyright (c) 2024 Robin Carlier. All rights reserved.
+Copyright (c) 2024 Rémy Degenne. All rights reserved.
+Copyright (c) 2024 Salvatore Mercuri, María Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2024 Salvatore Mercuri. All rights reserved.
+Copyright (c) 2024 Scott Carnahan. All rights reserved.
+Copyright (c) 2024 Shanghe Chen. All rights reserved.
+Copyright (c) 2024 Sina Hazratpour. All rights reserved.
+Copyright (c) 2024 Sophie Morel. All rights reserved.
+Copyright (c) 2024 Sven Manthe. All rights reserved.
+Copyright (c) 2024 Sébastien Gouëzel. All rights reserved.
+Copyright (c) 2024 Thomas Browning. All rights reserved.
+Copyright (c) 2024 Thomas Lanard. All rights reserved.
+Copyright (c) 2024 Tom Kranz. All rights reserved.
+Copyright (c) 2024 Vincent Beffara. All rights reserved.
+Copyright (c) 2024 Violeta Hernández Palacios. All rights reserved.
+Copyright (c) 2024 Weihong Xu. All rights reserved.
+Copyright (c) 2024 Xavier Roblot. All rights reserved.
+Copyright (c) 2024 Yakov Pechersky. All rights reserved.
+Copyright (c) 2024 Yaël Dillies, Andrew Yang. All rights reserved.
+Copyright (c) 2024 Yaël Dillies, Bhavik Mehta. All rights reserved.
+Copyright (c) 2024 Yaël Dillies, Kalle Kytölä, Kin Yau James Wong. All rights reserved.
+Copyright (c) 2024 Yaël Dillies, Kin Yau James Wong. All rights reserved.
+Copyright (c) 2024 Yaël Dillies, Patrick Luo, Bhavik Mehta. All rights reserved.
+Copyright (c) 2024 Yaël Dillies. All rights reserved.
+Copyright (c) 2024 Yoh Tanimoto. All rights reserved.
+Copyright (c) 2024 Yongle Hu. All rights reserved.
+Copyright (c) 2024 Yudai Yamazaki. All rights reserved.
+Copyright (c) 2024 Yuma Mizuno. All rights reserved.
+Copyright (c) 2024 Yunzhou Xie. All rights reserved.
+Copyright (c) 2024 Yury Kudryashov. All rights reserved.
+Copyright (c) 2025 A Tucker. All rights reserved.
+Copyright (c) 2025 Adam Topaz. All rights reserved.
+Copyright (c) 2025 Alastair Irving. All rights reserved.
+Copyright (c) 2025 Alex J. Best, Yaël Dillies. All rights reserved.
+Copyright (c) 2025 Alex Meiburg. All rights reserved.
+Copyright (c) 2025 Amelia Livingston. All rights reserved.
+Copyright (c) 2025 Anatole Dedecker. All rights reserved.
+Copyright (c) 2025 Andrew Yang. All rights reserved.
+Copyright (c) 2025 Ansar Azhdarov. All rights reserved.
+Copyright (c) 2025 Anthony Fernandes. All rights reserved.
+Copyright (c) 2025 Antoine Chambert-Loir & María-Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2025 Antoine Chambert-Loir and Filippo Nuccio. All rights reserved.
+Copyright (c) 2025 Antoine Chambert-Loir and María-Inés de Frutos Fernández. All rights reserved.
+Copyright (c) 2025 Antoine Chambert-Loir, María Inés de Frutos Fernández. All rights reserved.
+Copyright (c) 2025 Antoine Chambert-Loir, María Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2025 Antoine Chambert-Loir. All rights reserved.
+Copyright (c) 2025 Artie Khovanov. All rights reserved.
+Copyright (c) 2025 Attila Gáspár. All rights reserved.
+Copyright (c) 2025 Aviv Bar Natan. All rights reserved.
+Copyright (c) 2025 Beibei Xiong. All rights reserved.
+Copyright (c) 2025 Ben Eltschig. All rights reserved.
+Copyright (c) 2025 Benoît Guillemet. All rights reserved.
+Copyright (c) 2025 Bernhard Reinke. All rights reserved.
+Copyright (c) 2025 Bjørn Kjos-Hanssen. All rights reserved.
+Copyright (c) 2025 Bjørn Solheim. All rights reserved.
+Copyright (c) 2025 Blake Farman. All rights reserved.
+Copyright (c) 2025 Bolton Bailey. All rights reserved.
+Copyright (c) 2025 Brian Nugent. All rights reserved.
+Copyright (c) 2025 Bryan Wang. All rights reserved.
+Copyright (c) 2025 Calle Sönne. All rights reserved.
+Copyright (c) 2025 Chris Birkbeck. All rights reserved.
+Copyright (c) 2025 Christian Krause. All rights reserved.
+Copyright (c) 2025 Christian Merten, Andrew Yang. All rights reserved.
+Copyright (c) 2025 Christian Merten, Yi Song, Sihan Su. All rights reserved.
+Copyright (c) 2025 Christian Merten. All rights reserved.
+Copyright (c) 2025 Christopher Hoskin. All rights reserved.
+Copyright (c) 2025 Concordance Inc. dba Harmonic. All rights reserved.
+Copyright (c) 2025 Dagur Asgeirsson. All rights reserved.
+Copyright (c) 2025 Damien Thomine. All rights reserved.
+Copyright (c) 2025 Daniel Figueroa. All rights reserved.
+Copyright (c) 2025 Daniel Morrison. All rights reserved.
+Copyright (c) 2025 David Kurniadi Angdinata. All rights reserved.
+Copyright (c) 2025 David Ledvinka. All rights reserved.
+Copyright (c) 2025 David Loeffler. All rights reserved.
+Copyright (c) 2025 Dexin Zhang. All rights reserved.
+Copyright (c) 2025 Dion Leijnse. All rights reserved.
+Copyright (c) 2025 Emily Riehl. All rights reserved.
+Copyright (c) 2025 Eric Wieser. All rights reserved.
+Copyright (c) 2025 Etienne Marion. All rights reserved.
+Copyright (c) 2025 FLT Project. All rights reserved.
+Copyright (c) 2025 Fabian Odermatt. All rights reserved.
+Copyright (c) 2025 Fabrizio Barroero. All rights reserved.
+Copyright (c) 2025 Fangming Li. All rights reserved.
+Copyright (c) 2025 Fernando Chu. All rights reserved.
+Copyright (c) 2025 Filippo A. E. Nuccio. All rights reserved.
+Copyright (c) 2025 Finn Mortimore. All rights reserved.
+Copyright (c) 2025 Floris van Doorn and Hannah Scholz. All rights reserved.
+Copyright (c) 2025 Francisco Silva. All rights reserved.
+Copyright (c) 2025 Frédéric Dupuis. All rights reserved.
+Copyright (c) 2025 Gaëtan Serré. All rights reserved.
+Copyright (c) 2025 George McNinch. All rights reserved.
+Copyright (c) 2025 Gregory Wickham. All rights reserved.
+Copyright (c) 2025 Hang Lu Su. All rights reserved.
+Copyright (c) 2025 Ilmārs Cīrulis. All rights reserved.
+Copyright (c) 2025 Jacob Reinhold. All rights reserved.
+Copyright (c) 2025 Jakob Stiefel. All rights reserved.
+Copyright (c) 2025 Jakob von Raumer. All rights reserved.
+Copyright (c) 2025 Janos Wolosz. All rights reserved.
+Copyright (c) 2025 Jeremy Tan. All rights reserved.
+Copyright (c) 2025 Jesse Alama. All rights reserved.
+Copyright (c) 2025 Jiedong Jiang, Christian Merten. All rights reserved.
+Copyright (c) 2025 Jiedong Jiang. All rights reserved.
+Copyright (c) 2025 Jingting Wang, Junyan Xu. All rights reserved.
+Copyright (c) 2025 Jinzhao Pan. All rights reserved.
+Copyright (c) 2025 Jireh Loreaux. All rights reserved.
+Copyright (c) 2025 Jon Bannon. All rights reserved.
+Copyright (c) 2025 Jon Eugster. All rights reserved.
+Copyright (c) 2025 Joseph Hua. All rights reserved.
+Copyright (c) 2025 Joseph Myers, Yaël Dillies. All rights reserved.
+Copyright (c) 2025 Joseph Myers. All rights reserved.
+Copyright (c) 2025 Joël Riou. All rights reserved.
+Copyright (c) 2025 Jujian Zhang. All rights reserved.
+Copyright (c) 2025 Julian Berman. All rights reserved.
+Copyright (c) 2025 Julian Komaromy. All rights reserved.
+Copyright (c) 2025 Junqi Liu. All rights reserved.
+Copyright (c) 2025 Junyan Xu. All rights reserved.
+Copyright (c) 2025 Jz Pan. All rights reserved.
+Copyright (c) 2025 Kenny Lau. All rights reserved.
+Copyright (c) 2025 Kevin Buzzard. All rights reserved.
+Copyright (c) 2025 Kevin H. Wilson. All rights reserved.
+Copyright (c) 2025 Kexing Ying. All rights reserved.
+Copyright (c) 2025 Kim Morrison. All rights reserved.
+Copyright (c) 2025 Lean FRO, LLC. All rights reserved.
+Copyright (c) 2025 Lua Viana Reis. All rights reserved.
+Copyright (c) 2025 Luigi Massacci. All rights reserved.
+Copyright (c) 2025 Madison Crim, Aaron Liu, Justus Springer, Junyan Xu. All rights reserved.
+Copyright (c) 2025 Mario Carneiro. All rights reserved.
+Copyright (c) 2025 Markus Himmel, Andrew Yang. All rights reserved.
+Copyright (c) 2025 Markus Himmel. All rights reserved.
+Copyright (c) 2025 María Inés de Frutos-Fernández & Xavier Généreux. All rights reserved.
+Copyright (c) 2025 María Inés de Frutos-Fernández, Filippo A. E. Nuccio. All rights reserved.
+Copyright (c) 2025 María Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2025 Matteo Cipollina. All rights reserved.
+Copyright (c) 2025 Michael R. Douglas. All rights reserved.
+Copyright (c) 2025 Michael Rothgang. All rights reserved.
+Copyright (c) 2025 Michael Stoll. All rights reserved.
+Copyright (c) 2025 Michal Staromiejski. All rights reserved.
+Copyright (c) 2025 Michał Mrugała. All rights reserved.
+Copyright (c) 2025 Michał Świętek. All rights reserved.
+Copyright (c) 2025 Miriam Philipp, Justus Springer and Junyan Xu. All rights reserved.
+Copyright (c) 2025 Mitchell Horner. All rights reserved.
+Copyright (c) 2025 Moisés Herradón Cueto. All rights reserved.
+Copyright (c) 2025 Monica Omar. All rights reserved.
+Copyright (c) 2025 Moritz Doll. All rights reserved.
+Copyright (c) 2025 Nailin Guan, Jingting Wang. All rights reserved.
+Copyright (c) 2025 Nailin Guan. All rights reserved.
+Copyright (c) 2025 Nikolas Tapia. All rights reserved.
+Copyright (c) 2025 Noam Atar. All rights reserved.
+Copyright (c) 2025 Oliver Butterley. All rights reserved.
+Copyright (c) 2025 Oliver Nash. All rights reserved.
+Copyright (c) 2025 Olivia Röhrig. All rights reserved.
+Copyright (c) 2025 P. Michael Kielstra. All rights reserved.
+Copyright (c) 2025 Pablo Donato. All rights reserved.
+Copyright (c) 2025 Patrick Massot. All rights reserved.
+Copyright (c) 2025 Paul Lezeau. All rights reserved.
+Copyright (c) 2025 Peter Nelson and Junyan Xu. All rights reserved.
+Copyright (c) 2025 Peter Nelson. All rights reserved.
+Copyright (c) 2025 Peter Pfaffelhuber. All rights reserved.
+Copyright (c) 2025 Pim Otte. All rights reserved.
+Copyright (c) 2025 Raphael Douglas Giles. All rights reserved.
+Copyright (c) 2025 Riccardo Brasca. All rights reserved.
+Copyright (c) 2025 Rida Hamadani. All rights reserved.
+Copyright (c) 2025 Robin Carlier. All rights reserved.
+Copyright (c) 2025 Ruben Van de Velde. All rights reserved.
+Copyright (c) 2025 Rémy Degenne. All rights reserved.
+Copyright (c) 2025 Sahan Wijetunga. All rights reserved.
+Copyright (c) 2025 Salvatore Mercuri. All rights reserved.
+Copyright (c) 2025 Scott Carnahan. All rights reserved.
+Copyright (c) 2025 Sihan Su. All rights reserved.
+Copyright (c) 2025 Silvère Gangloff. All rights reserved.
+Copyright (c) 2025 Sina Hazratpour. All rights reserved.
+Copyright (c) 2025 Snir Broshi. All rights reserved.
+Copyright (c) 2025 Sophie Morel. All rights reserved.
+Copyright (c) 2025 Stefan Kebekus. All rights reserved.
+Copyright (c) 2025 Stefano Rocca. All rights reserved.
+Copyright (c) 2025 Stepan Nesterov. All rights reserved.
+Copyright (c) 2025 Steven Herbert. All rights reserved.
+Copyright (c) 2025 Sven Holtrop and Leonid Ryvkin. All rights reserved.
+Copyright (c) 2025 Sven Manthe. All rights reserved.
+Copyright (c) 2025 Sébastien Gouëzel. All rights reserved.
+Copyright (c) 2025 Tanner Duve. All rights reserved.
+Copyright (c) 2025 Thomas Browning. All rights reserved.
+Copyright (c) 2025 Tommy Löfgren. All rights reserved.
+Copyright (c) 2025 Vasilii Nesterov. All rights reserved.
+Copyright (c) 2025 Violeta Hernández Palacios. All rights reserved.
+Copyright (c) 2025 Vlad Tsyrklevich. All rights reserved.
+Copyright (c) 2025 Weijie Jiang. All rights reserved.
+Copyright (c) 2025 Weiyi Wang. All rights reserved.
+Copyright (c) 2025 Wenrong Zou. All rights reserved.
+Copyright (c) 2025 William Coram. All rights reserved.
+Copyright (c) 2025 Winston Yin. All rights reserved.
+Copyright (c) 2025 X. Roblot. All rights reserved.
+Copyright (c) 2025 Xavier Généreux. All rights reserved.
+Copyright (c) 2025 Xavier Roblot. All rights reserved.
+Copyright (c) 2025 Yacine Benmeuraiem. All rights reserved.
+Copyright (c) 2025 Yakov Pechersky. All rights reserved.
+Copyright (c) 2025 Yan Yablonovskiy. All rights reserved.
+Copyright (c) 2025 Yaël Dillies, Andrew Yang. All rights reserved.
+Copyright (c) 2025 Yaël Dillies, Christian Merten, Michał Mrugała, Andrew Yang. All rights reserved.
+Copyright (c) 2025 Yaël Dillies, Joël Riou. All rights reserved.
+Copyright (c) 2025 Yaël Dillies, Michał Mrugała, Andrew Yang. All rights reserved.
+Copyright (c) 2025 Yaël Dillies, Michał Mrugała, Yunzhou Xie. All rights reserved.
+Copyright (c) 2025 Yaël Dillies, Michał Mrugała. All rights reserved.
+Copyright (c) 2025 Yaël Dillies, Patrick Luo. All rights reserved.
+Copyright (c) 2025 Yaël Dillies, Strahinja Gvozdić, Bhavik Mehta. All rights reserved.
+Copyright (c) 2025 Yaël Dillies. All rights reserved.
+Copyright (c) 2025 Yizheng Zhu. All rights reserved.
+Copyright (c) 2025 Yoh Tanimoto. All rights reserved.
+Copyright (c) 2025 Yong-Gyu Choi. All rights reserved.
+Copyright (c) 2025 Yongle Hu. All rights reserved.
+Copyright (c) 2025 Yongxi Lin. All rights reserved.
+Copyright (c) 2025 Youheng Luo. All rights reserved.
+Copyright (c) 2025 Yuma Mizuno. All rights reserved.
+Copyright (c) 2025 Yunzhou Xie. All rights reserved.
+Copyright (c) 2025 Yury G. Kudryashov. All rights reserved.
+Copyright (c) 2025 Yury Kudryashov. All rights reserved.
+Copyright (c) 2025 Yuval Filmus. All rights reserved.
+Copyright (c) 2025 Štěpán Holub. All rights reserved.
+Copyright (c) 2026 A. M. Berns. All rights reserved.
+Copyright (c) 2026 Aaron Liu. All rights reserved.
+Copyright (c) 2026 Adam Kiezun. All rights reserved.
+Copyright (c) 2026 Adam Topaz. All rights reserved.
+Copyright (c) 2026 Anatole Dedecker. All rights reserved.
+Copyright (c) 2026 Andrew Yang. All rights reserved.
+Copyright (c) 2026 Antoine Chambert-Loir & María Inés de Frutos—Fernández. All rights reserved.
+Copyright (c) 2026 Antoine Chambert-Loir, María Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2026 Antoine Chambert-Loir, María-Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2026 Antoine Chambert-Loir. All rights reserved.
+Copyright (c) 2026 Arnoud van der Leer. All rights reserved.
+Copyright (c) 2026 Artie Khovanov. All rights reserved.
+Copyright (c) 2026 Attila Gáspár. All rights reserved.
+Copyright (c) 2026 Ben Eltschig. All rights reserved.
+Copyright (c) 2026 Benoît Guillemet. All rights reserved.
+Copyright (c) 2026 Bhavik Mehta. All rights reserved.
+Copyright (c) 2026 Bingyu Xia. All rights reserved.
+Copyright (c) 2026 Blake Farman. All rights reserved.
+Copyright (c) 2026 Bo Cowgill. All rights reserved.
+Copyright (c) 2026 Boyang Hu. All rights reserved.
+Copyright (c) 2026 Brian Nugent. All rights reserved.
+Copyright (c) 2026 Calle Sönne. All rights reserved.
+Copyright (c) 2026 Chris Birkbeck. All rights reserved.
+Copyright (c) 2026 Christian Merten. All rights reserved.
+Copyright (c) 2026 Dagur Asgeirsson. All rights reserved.
+Copyright (c) 2026 Damiano Testa. All rights reserved.
+Copyright (c) 2026 Daniel Carranza. All rights reserved.
+Copyright (c) 2026 Daniel Morrison. All rights reserved.
+Copyright (c) 2026 David Ledvinka. All rights reserved.
+Copyright (c) 2026 David Loeffler. All rights reserved.
+Copyright (c) 2026 Dennj Osele. All rights reserved.
+Copyright (c) 2026 Dhruv Gupta. All rights reserved.
+Copyright (c) 2026 Edison Xie. All rights reserved.
+Copyright (c) 2026 Edward van de Meent. All rights reserved.
+Copyright (c) 2026 Elazar Gershuni. All rights reserved.
+Copyright (c) 2026 Emlis. All rights reserved.
+Copyright (c) 2026 Eric Paul. All rights reserved.
+Copyright (c) 2026 Eric Wieser. All rights reserved.
+Copyright (c) 2026 Etienne Marion. All rights reserved.
+Copyright (c) 2026 Evan Spotte-Smith, Bhavik Mehta. All rights reserved.
+Copyright (c) 2026 Fabrizio Barroero. All rights reserved.
+Copyright (c) 2026 Felix Pernegger. All rights reserved.
+Copyright (c) 2026 Fengyang Wang. All rights reserved.
+Copyright (c) 2026 Fernando Chu. All rights reserved.
+Copyright (c) 2026 Floris van Doorn and Hannah Scholz. All rights reserved.
+Copyright (c) 2026 Frédéric Dupuis. All rights reserved.
+Copyright (c) 2026 Gaëtan Serré. All rights reserved.
+Copyright (c) 2026 Hampus Nyberg. All rights reserved.
+Copyright (c) 2026 Hang Lu Su, Katerina Hristova. All rights reserved.
+Copyright (c) 2026 Hang Lu Su, Valerio Proietti. All rights reserved.
+Copyright (c) 2026 Hang Lu Su. All rights reserved.
+Copyright (c) 2026 Huanyu Zheng. All rights reserved.
+Copyright (c) 2026 Jack McCarthy. All rights reserved.
+Copyright (c) 2026 Jack McKoen. All rights reserved.
+Copyright (c) 2026 Jakob Scharmberg. All rights reserved.
+Copyright (c) 2026 Jeremy Parker. All rights reserved.
+Copyright (c) 2026 Jiabai Wang. All rights reserved.
+Copyright (c) 2026 Jiaxi Mo. All rights reserved.
+Copyright (c) 2026 Jiedong Jiang, Christian Merten. All rights reserved.
+Copyright (c) 2026 Jiedong Jiang. All rights reserved.
+Copyright (c) 2026 Jireh Loreaux. All rights reserved.
+Copyright (c) 2026 John Rozmarynowycz. All rights reserved.
+Copyright (c) 2026 Johns Hopkins Category Theory Seminar. All rights reserved.
+Copyright (c) 2026 Jon Bannon, Monica Omar. All rights reserved.
+Copyright (c) 2026 Joseph Myers. All rights reserved.
+Copyright (c) 2026 Joël Riou. All rights reserved.
+Copyright (c) 2026 Judith Ludwig, Christian Merten. All rights reserved.
+Copyright (c) 2026 Jun Kwon. All rights reserved.
+Copyright (c) 2026 Junye Ji. All rights reserved.
+Copyright (c) 2026 Justin Lai. All rights reserved.
+Copyright (c) 2026 Justus Springer. All rights reserved.
+Copyright (c) 2026 Kenny Lau. All rights reserved.
+Copyright (c) 2026 Kevin Buzzard. All rights reserved.
+Copyright (c) 2026 Kevin Gomez. All rights reserved.
+Copyright (c) 2026 Kevin H. Wilson. All rights reserved.
+Copyright (c) 2026 Kirill Kondrashov. All rights reserved.
+Copyright (c) 2026 Lean FRO, LLC. All rights reserved.
+Copyright (c) 2026 Leo Diedering. All rights reserved.
+Copyright (c) 2026 Leonid Ryvkin. All rights reserved.
+Copyright (c) 2026 Leopold Mayer. All rights reserved.
+Copyright (c) 2026 Martin Winter. All rights reserved.
+Copyright (c) 2026 María Inés de Frutos-Fernández, Xavier Généreux. All rights reserved.
+Copyright (c) 2026 María Inés de Frutos-Fernández. All rights reserved.
+Copyright (c) 2026 Matteo Cipollina. All rights reserved.
+Copyright (c) 2026 Michael Rothgang. All rights reserved.
+Copyright (c) 2026 Michael Stoll. All rights reserved.
+Copyright (c) 2026 Michail Karatarakis. All rights reserved.
+Copyright (c) 2026 Michał Świętek. All rights reserved.
+Copyright (c) 2026 Mitchell Horner. All rights reserved.
+Copyright (c) 2026 Monica Omar. All rights reserved.
+Copyright (c) 2026 Moritz Doll. All rights reserved.
+Copyright (c) 2026 Nailin Guan, Jingting Wang. All rights reserved.
+Copyright (c) 2026 Nailin Guan. All rights reserved.
+Copyright (c) 2026 Newell Jensen. All rights reserved.
+Copyright (c) 2026 Niels Voss, Arnav Mehta. All rights reserved.
+Copyright (c) 2026 Nirvana Coppola, María Inés de Frutos-Fernández, Catherine Hsu.
+Copyright (c) 2026 Octavian Halmaghi. All rights reserved.
+Copyright (c) 2026 Oliver Nash. All rights reserved.
+Copyright (c) 2026 Olivia Röhrig. All rights reserved.
+Copyright (c) 2026 Patrick Massot. All rights reserved.
+Copyright (c) 2026 Paul Cadman. All rights reserved.
+Copyright (c) 2026 Peter Pfaffelhuber. All rights reserved.
+Copyright (c) 2026 Ralf Stephan. All rights reserved.
+Copyright (c) 2026 Rao Xiaojia. All rights reserved.
+Copyright (c) 2026 Raphael Douglas Giles. All rights reserved.
+Copyright (c) 2026 Riccardo Brasca. All rights reserved.
+Copyright (c) 2026 Richard Hill. All rights reserved.
+Copyright (c) 2026 Rida Hamadani. All rights reserved.
+Copyright (c) 2026 Robert Hawkins. All rights reserved.
+Copyright (c) 2026 Robin Carlier. All rights reserved.
+Copyright (c) 2026 Ruize Chen. All rights reserved.
+Copyright (c) 2026 Runtian Zhou. All rights reserved.
+Copyright (c) 2026 Rémy Degenne, Kexing Ying. All rights reserved.
+Copyright (c) 2026 Rémy Degenne. All rights reserved.
+Copyright (c) 2026 Sabrina Jewson. All rights reserved.
+Copyright (c) 2026 Salvatore Mercuri. All rights reserved.
+Copyright (c) 2026 Scott Carnahan. All rights reserved.
+Copyright (c) 2026 Sebastian Kumar. All rights reserved.
+Copyright (c) 2026 Seewoo Lee. All rights reserved.
+Copyright (c) 2026 Sidharth Hariharan. All rights reserved.
+Copyright (c) 2026 Sophie Morel. All rights reserved.
+Copyright (c) 2026 Stefan Kebekus. All rights reserved.
+Copyright (c) 2026 Stepan Nesterov. All rights reserved.
+Copyright (c) 2026 Sébastien Gouëzel. All rights reserved.
+Copyright (c) 2026 The PrimeNumberTheoremAnd contributors. All rights reserved.
+Copyright (c) 2026 Thomas Browning, Andrew Yang. All rights reserved.
+Copyright (c) 2026 Thomas Browning, Bhavik Mehta. All rights reserved.
+Copyright (c) 2026 Thomas Browning, Christian Merten. All rights reserved.
+Copyright (c) 2026 Thomas Browning. All rights reserved.
+Copyright (c) 2026 Thomas Lince. All rights reserved.
+Copyright (c) 2026 Tian Chen. All rights reserved.
+Copyright (c) 2026 Tianyi Zhao. All rights reserved.
+Copyright (c) 2026 Tjeerd Jan Heeringa. All rights reserved.
+Copyright (c) 2026 Tomaz Mascarenhas. All rights reserved.
+Copyright (c) 2026 Violeta Hernández Palacios. All rights reserved.
+Copyright (c) 2026 Vlad Tsyrklevich. All rights reserved.
+Copyright (c) 2026 Weiyi Wang. All rights reserved.
+Copyright (c) 2026 Wenrong Zou. All rights reserved.
+Copyright (c) 2026 Wrenna Robson. All rights reserved.
+Copyright (c) 2026 Xavier Généreux, María Inés de Frutos Fernández. All rights reserved.
+Copyright (c) 2026 Xavier Généreux. All rights reserved.
+Copyright (c) 2026 Xavier Roblot. All rights reserved.
+Copyright (c) 2026 Yannis Monbru-Carcelero. All rights reserved.
+Copyright (c) 2026 Yaël Dillies. All rights reserved.
+Copyright (c) 2026 Yoh Tanimoto. All rights reserved.
+Copyright (c) 2026 Yongle Hu. All rights reserved.
+Copyright (c) 2026 Yongxi Lin. All rights reserved.
+Copyright (c) 2026 Yuanxia Xu. All rights reserved.
+Copyright (c) 2026 Yuma Mizuno. All rights reserved.
+Copyright (c) 2026 Yunzhou Xie. All rights reserved.
+Copyright (c) 2026 Yury G. Kudryashov. All rights reserved.
+Copyright (c) 2026 Yury Kudryashov. All rights reserved.
+Copyright (c) 2026 Yuval Filmus. All rights reserved.
+Copyright (c) 2026 Zikang Yu. All rights reserved.
+Copyright (c) 2026 Ziyan Wei. All rights reserved.
