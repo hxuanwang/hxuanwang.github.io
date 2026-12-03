@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "IDEA OF IDEA",
+  "short_name": "IDEA OF IDEA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111623",
+  "theme_color": "#111623",
+  "icons": [
+    { "src": "idea-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "idea-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
