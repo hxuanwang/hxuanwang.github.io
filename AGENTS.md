@@ -20,6 +20,12 @@
 Runtime/component logic belongs in owning plugin repos (`al_folio_core`, `al_folio_distill`, `al_search`, `al_icons`, `al_cookie`, and other `al-*` gems).
 Long-form documentation lives in `docs/`; keep this root file as the short discovery entry point for coding agents.
 
+## CI Runtime
+
+- Use `ruby/setup-ruby@v1` with `ruby-version: "3.3"` for Jekyll build, test, and post-deploy jobs. The series selects the latest compatible patch release. After `ubuntu-latest` moved to Ubuntu 26.04, the old `3.3.5` and `3.2.2` pins returned HTTP 404 during Ruby setup.
+- Run the locked Playwright suite on `ubuntu-24.04`, which its browser dependencies support. Revisit the runner when updating Playwright.
+- Run `npm ci` and `npm run lint:prettier` so CI and local formatting use the versions in `package-lock.json`.
+
 ## Validated Local Command Set
 
 Run from repo root:
