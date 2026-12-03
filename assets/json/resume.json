@@ -5,7 +5,7 @@
     "image": "",
     "email": "wanghaoxuan@mail.ustc.edu.cn",
     "url": "https://hxuanwang.github.io",
-    "summary": "Research interests include applying mathematics in reconfigurable structures and metamaterials, computing stable homotopy groups of spheres, and integrating machine learning techniques into mathematical research.",
+    "summary": "Applications of mathematics to reconfigurable structures and metamaterials, stable homotopy groups of spheres, and machine learning in mathematical research.",
     "location": {
       "address": "96 Jinzhai Rd.",
       "postalCode": "230026",
@@ -19,16 +19,10 @@
       "institution": "University of Science and Technology of China (USTC)",
       "location": "Hefei, China",
       "area": "School of the Gifted Young",
-      "studyType": "Freshman",
+      "studyType": "Undergraduate student",
       "startDate": "2025-09-01",
       "endDate": "2029-06-01",
-      "score": "GPA 3.79/4.3",
-      "courses": [
-        "Foundations of Geometry (MATH2003) - Grade 3.7/4.3",
-        "Modern Algebra (MATH3001)",
-        "Electromagnetism A (PHYS1004A)",
-        "C Computer Programming (CS1003) - Grade 3.7/4.3"
-      ]
+      "score": "GPA 3.8/4.3"
     }
   ],
   "volunteer": [
@@ -41,18 +35,10 @@
       "summary": "Arranged the procedure of a robotics competition for USTC students."
     }
   ],
-  "skills": [
+  "awards": [
     {
-      "name": "Computer Languages",
-      "keywords": ["Python", "C", "LaTeX", "Typst", "R"]
-    },
-    {
-      "name": "Scientific Computing",
-      "keywords": ["Mathematica", "SageMath", "PARI"]
-    },
-    {
-      "name": "Modeling and Simulation",
-      "keywords": ["Blender", "MATLAB"]
+      "title": "Excellent Student Scholarship – Bronze",
+      "date": "2026-10"
     }
   ],
   "interests": [

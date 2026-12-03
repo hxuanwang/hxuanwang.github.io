@@ -38,7 +38,6 @@ pagination:
           {% if post.description %}
             <p>{{ post.description | escape }}</p>
           {% endif %}
-          <span class="blog-read-link">Read post <span aria-hidden="true">→</span></span>
         </div>
         {% if post.thumbnail %}
           <img class="blog-entry-cover" src="{{ post.thumbnail | relative_url }}"
