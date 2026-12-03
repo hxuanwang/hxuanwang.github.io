@@ -131,7 +131,7 @@ These files help Copilot agents understand project conventions, build requiremen
 
 ### Copilot Environment Setup
 
-A GitHub Actions workflow (`.github/workflows/copilot-setup-steps.yml`) automatically configures the Copilot environment with required dependencies (Ruby 3.3.5, Python 3.13, Node.js, ImageMagick, nbconvert) before agent execution.
+A GitHub Actions workflow (`.github/workflows/copilot-setup-steps.yml`) configures the Copilot environment with Ruby 3.3, Python 3.13, Node.js, ImageMagick, and nbconvert. See the [CI runtime notes](../AGENTS.md#ci-runtime) for version selection.
 
 ### Important: Verify Agent Output
 
