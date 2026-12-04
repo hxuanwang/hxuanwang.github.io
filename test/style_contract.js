@@ -62,8 +62,8 @@ if (/gem 'al_math',\s*:git =>/.test(gemfile)) {
 }
 
 const siteCustomizations = {
-  _layouts: "blog-post.liquid",
-  _sass: "_themes.scss",
+  _layouts: ["blog-post.liquid", "blog-redirect.liquid"],
+  _sass: ["_themes.scss"],
 };
 
 for (const corePath of ["_includes", "_layouts", "_sass", "_scripts", "assets/tailwind", "tailwind.config.js", "assets/webfonts"]) {
@@ -71,7 +71,7 @@ for (const corePath of ["_includes", "_layouts", "_sass", "_scripts", "assets/ta
     continue;
   }
   const customization = siteCustomizations[corePath];
-  if (customization && fs.readdirSync(path.join(root, corePath)).every((entry) => entry === customization)) {
+  if (customization && fs.readdirSync(path.join(root, corePath)).every((entry) => customization.includes(entry))) {
     continue;
   }
   failures.push(`Starter must not own core component path \`${corePath}\`; move ownership to the corresponding gem.`);
